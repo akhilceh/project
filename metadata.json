@@ -1,0 +1,8 @@
+{
+  "name": "Browser Forensics Timeline Generator",
+  "description": "A forensic tool to extract, analyze, and visualize user browsing behavior from browser artifacts. It reconstructs events like visited URLs, searches, and downloads into a chronological timeline.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
